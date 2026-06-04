@@ -414,5 +414,5 @@ Add your Tableau Public dashboard URL here
 ## GitHub Repository
 
 ```text
-Add your GitHub repository URL here
+https://github.com/shanikaKodithuwakku/Victoria-Crash-Analysis-Tableau
 ```
