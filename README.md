@@ -400,13 +400,13 @@ Melbourne, Australia
 
 ---
 
-## Tableau Dashboard
+## Project Resources
 
-If published on Tableau Public:
-
-```text
-Add your Tableau Public dashboard URL here
-```
+- `tableau/` – Tableau workbook
+- `data/` – Dataset used for the analysis
+- `images/` – Dashboard screenshots
+- `presentation/` – Final project presentation
+- `docs/` – Project report
 
 ---
 
