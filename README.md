@@ -406,7 +406,18 @@ Melbourne, Australia
 - `data/` – Dataset used for the analysis
 - `images/` – Dashboard screenshots
 - `presentation/` – Final project presentation
-- `docs/` – Project report
+
+---
+
+## Tableau Dashboard
+
+The interactive Tableau dashboard is included in this repository as a packaged Tableau workbook (`.twbx`).
+
+**Workbook:** `tableau/Victoria_Crash_Analysis_Dashboard.twbx`
+
+Dashboard screenshots are also available in the `images/` folder.
+
+> **Note:** The dashboard is currently available as a downloadable Tableau workbook. A Tableau Public link may be added in the future.
 
 ---
 
