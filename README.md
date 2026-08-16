@@ -54,7 +54,6 @@ The Tableau dashboard was designed to:
 
 ## Dashboard Preview
 
-> Add screenshots of your Tableau dashboards in the images folder and reference them here.
 
 ### Overview Dashboard
 
