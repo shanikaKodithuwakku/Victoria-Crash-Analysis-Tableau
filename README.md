@@ -390,19 +390,29 @@ Victoria-Crash-Analysis-Tableau/
 
 **Shanika Kodithuwakku**
 
-Senior Software Test Engineer | Aspiring Data Analyst
+Data Analyst | Business Analyst | Senior Software Test Engineer
 
-RMIT Business Analytics and Visualisation Program
+📍 Melbourne, Australia
 
-DAT106-2026-JANA-ClassA
+### Project Context
 
-Melbourne, Australia
+This project was developed as the **completion project for the RMIT Business Analytics and Visualisation Program**.
+
+**Course:** RMIT Business Analytics and Visualisation  
+**Cohort:** DAT106-2026-JANA-ClassA
+
+The project demonstrates the practical application of data analysis, data cleaning, data visualisation, dashboard development, data storytelling, and business insight generation using Tableau.
+
+### Connect with Me
+
+- LinkedIn: [Shanika Kodithuwakku](https://www.linkedin.com/in/shanikak)
+- GitHub: [shanikak](https://github.com/shanikak)
 
 ---
 
 ## Project Resources
 
-- `tableau/` – Tableau workbook
+- `tableau/` – Tableau packaged workbook
 - `data/` – Dataset used for the analysis
 - `images/` – Dashboard screenshots
 - `presentation/` – Final project presentation
@@ -421,8 +431,12 @@ Dashboard screenshots are also available in the `images/` folder.
 
 ---
 
-## GitHub Repository
+## ATS Keywords
 
-```text
-https://github.com/shanikaKodithuwakku/Victoria-Crash-Analysis-Tableau
-```
+Tableau, Data Analysis, Data Cleaning, Data Visualisation, Exploratory Data Analysis (EDA), Road Safety Analysis, Crash Analysis, Trend Analysis, Data Storytelling, Dashboard Development, Business Insights, Stakeholder Reporting, Business Intelligence, Microsoft Excel, Tableau Dashboard, GitHub Portfolio
+
+---
+
+## License
+
+This project is for educational and portfolio purposes only.
